@@ -331,7 +331,7 @@ def show_inference_explanation(inference_details: Dict, crisp_inputs: Dict):
                         showlegend=False,
                         margin=dict(l=0, r=0, t=0, b=0)
                     )
-                    st.plotly_chart(fig, use_container_width=True)
+                    st.plotly_chart(fig, use_container_width=True, key=f"plot_{var_name}_{idx}")
 
     # Mostrar reglas activadas
     st.markdown("### 2. Reglas Activadas")
